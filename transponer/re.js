@@ -7,7 +7,7 @@ let tonoActualIndex = 2; // Empezamos en RE
 // Nueva Regex más inteligente:
 // 1. Solo busca notas en mayúsculas o con la primera mayúscula (LA, La, DO, Do...)
 // 2. Evita confundir artículos comunes si están en minúsculas.
-const regexAcordes = /\b(DO#?|RE#?|MI#?|FA#?|SOL#?|LA#?|SI#?|DOB|REB|MIB|SOLB|LAB|SIB)(m|7|maj7|sus\d|add\d|dim|aug)?\b/g; 
+const regexAcordes = /\b(DO#?|RE#?|MI#?|FA#?|SOL#?|LA#?|SI#?|DOb|REb|MIb|SOLb|LAb|SIb)(m|7|maj7|sus\d|add\d|dim|aug)?\b/g; 
 // Quitamos la bandera 'i' (ignore case) para que sea sensible a mayúsculas
 
 function inicializar() {
